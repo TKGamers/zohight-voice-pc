@@ -2,7 +2,7 @@
   "name": "zohight-voice-pc",
   "productName": "ZoHight Voice",
   "version": "1.0.0",
-  "description": "แอปพูดคุยด้วยเสียงใกล้ตัวละครสำหรับ Minecraft (Windows)",
+  "description": "แอปไมค์สำหรับ Minecraft Bedrock/Win10 (Windows)",
   "main": "main.js",
   "author": "ZoHight",
   "license": "UNLICENSED",
@@ -19,7 +19,6 @@
     "productName": "ZoHight Voice",
     "files": ["main.js", "offline.html", "app-config.json", "package.json"],
     "win": {
-      "icon": "build/icon.ico",
       "target": [
         { "target": "nsis", "arch": ["x64"] },
         { "target": "portable", "arch": ["x64"] }
